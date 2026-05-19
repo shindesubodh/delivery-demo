@@ -1,0 +1,53 @@
+{
+  "risks": [
+    {
+      "id": "R1",
+      "title": "Third-party payment API rate limits may impact peak load",
+      "severity": "High",
+      "owner": "Backend team",
+      "mitigation": "Implement request queuing and exponential backoff"
+    },
+    {
+      "id": "R2",
+      "title": "Database migration requires maintenance window",
+      "severity": "Medium",
+      "owner": "Platform team",
+      "mitigation": "Schedule during low-traffic hours, have rollback script ready"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "title": "QA environment will be available throughout the sprint",
+      "owner": "QA team"
+    },
+    {
+      "id": "A2",
+      "title": "Design sign-off received before sprint end",
+      "owner": "Design team"
+    }
+  ],
+  "issues": [
+    {
+      "id": "I1",
+      "title": "Flaky integration tests causing intermittent CI failures",
+      "severity": "High",
+      "status": "In Progress",
+      "owner": "Platform team"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "D1",
+      "title": "Auth service v2 API — owned by Identity team, needed for user login redesign",
+      "status": "On track",
+      "due": "2026-05-30"
+    },
+    {
+      "id": "D2",
+      "title": "Marketing copy for new onboarding flow",
+      "status": "Blocked",
+      "due": "2026-05-23"
+    }
+  ]
+}
